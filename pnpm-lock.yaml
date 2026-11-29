@@ -9,7 +9,7 @@ overrides:
   protobufjs: 8.7.1
   ws: 8.21.1
   hono: 4.13.13
-  '@hono/node-server': 1.19.17
+  '@hono/node-server': 2.1.11
   postcss: 8.5.30
   postcss-selector-parser: 7.1.6
   nanoid: 3.3.20
@@ -354,9 +354,9 @@ packages:
       '@modelcontextprotocol/sdk':
         optional: true
 
-  '@hono/node-server@1.19.17':
-    resolution: {integrity: sha512-dSneS5qhiauZWGDCeK4o695Xd9nUNjviSZCMQrj10eetr8Uln1ucn6bbphOM6UynAMMtNIzZNSpL9vnASJwrPQ==}
-    engines: {node: '>=18.14.1'}
+  '@hono/node-server@2.1.11':
+    resolution: {integrity: sha512-KzKz9vl4vvr1vgLHamj+g5uonbrj5NwAdO3yzOS6cd2HjALVeOgTgeZOyAzNxejbkfOOPIcvuf/Tg8l1pEFLog==}
+    engines: {node: '>=20'}
     peerDependencies:
       hono: 4.13.13
 
@@ -1794,7 +1794,7 @@ snapshots:
       - utf-8-validate
     optional: true
 
-  '@hono/node-server@1.19.17(hono@4.13.13)':
+  '@hono/node-server@2.1.11(hono@4.13.13)':
     dependencies:
       hono: 4.13.13
 
@@ -1814,7 +1814,7 @@ snapshots:
 
   '@hyperframes/engine@0.7.61':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.13)
+      '@hono/node-server': 2.1.11(hono@4.13.13)
       '@hyperframes/core': 0.7.61
       '@hyperframes/parsers': 0.7.61
       hono: 4.13.13
@@ -1861,7 +1861,7 @@ snapshots:
       '@fontsource/oswald': 5.2.8
       '@fontsource/outfit': 5.2.8
       '@fontsource/space-mono': 5.2.9
-      '@hono/node-server': 1.19.17(hono@4.13.13)
+      '@hono/node-server': 2.1.11(hono@4.13.13)
       '@hyperframes/core': 0.7.61
       '@hyperframes/engine': 0.7.61
       '@hyperframes/lint': 0.7.61
@@ -2522,7 +2522,7 @@ snapshots:
 
   hyperframes@0.7.61(@types/node@25.9.5):
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.13)
+      '@hono/node-server': 2.1.11(hono@4.13.13)
       '@puppeteer/browsers': 3.0.6
       adm-zip: 0.6.1
       citty: 0.2.2
