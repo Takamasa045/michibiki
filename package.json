@@ -25,7 +25,7 @@
     "cli"
   ],
   "engines": {
-    "node": ">=24.18.0",
+    "node": ">=26.14.0",
     "pnpm": ">=11.13.1"
   },
   "scripts": {
@@ -41,7 +41,7 @@
     "video-router": "node apps/cli/dist/index.js"
   },
   "devDependencies": {
-    "@types/node": "^25.9.5",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
     "vitest": "^4.1.12"
   }
