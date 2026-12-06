@@ -25,7 +25,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=24.18.0"
+    "node": ">=24.23.0"
   },
   "files": [
     "dist/**/*.js",
